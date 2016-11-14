@@ -51,8 +51,13 @@ $(function(){
 	* Getting Information About Them
 * Getters & Setters
 * Events
-	* Types of Events
-		* .on()
+	* Common Types of Events
+		* click
+		* mouseover / mouseout / hover
+		* page load
+		* focus / blur
+	* Working With Events
+		* [.on()](http://api.jquery.com/on/)
 	* Callback Functions
 * jQuery Documentation
 
