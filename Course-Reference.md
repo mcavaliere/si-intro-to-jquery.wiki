@@ -41,7 +41,7 @@ $(function(){
 
 * Elements
 	* Selecting Elements
-		* Selectors
+		* [Selectors](http://api.jquery.com/category/selectors/)
 		* Traversal
 	* Manipulating Them
 		* .addClass() / .removeClass()
