@@ -39,6 +39,7 @@ $(function(){
 
 ### Important Concepts
 
+* The [ready() function](http://www.w3schools.com/jquery/event_ready.asp)
 * Elements
 	* Selecting Elements
 		* [Selectors](http://api.jquery.com/category/selectors/)
