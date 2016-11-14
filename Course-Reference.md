@@ -10,6 +10,8 @@ jQuery is a JavaScript library that makes doing things in JavaScript easier.
 * Used on millions of websites. 
 * Saves time, work, and thinking
 
+### Plain Ol' JavaScript vs jQuery
+
 ```js
 
 // Plain old JavaScript.
