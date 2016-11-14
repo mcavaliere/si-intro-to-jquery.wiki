@@ -1,7 +1,9 @@
 # Startup Institute - Intro to jQuery
 ## Course Outline
 
+This is a rough list of things that are important getting started with jQuery. We may not get to cover all of this in class, but review them and research them individually ongoing. They're all important, and will take practice to understand fully. 
 
+**More resources for the class can be found in [the course CodePen](http://codepen.io/mcavaliere/pen/mOERyM).*****
 
 ### What is jQuery?
 
